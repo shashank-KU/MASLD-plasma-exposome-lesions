@@ -1,0 +1,32 @@
+# Never commit participant data or anything derived from it
+data/**
+!data/README.md
+KEEP_LOCAL_*
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+
+# Pipeline outputs
+results/**
+!results/.gitkeep
+*.html
+*.pdf
+*.png
+*.tiff
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+renv/library/
+renv/staging/
+*_cache/
+*_files/
+
+# OS
+.DS_Store
+Thumbs.db

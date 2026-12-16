@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Plasma exposome and liver histology in MASLD: lesion-resolved analysis code"
+abstract: >-
+  Analysis pipeline relating the plasma exposome, endogenous metabolome and
+  lipidome to 14 pre-specified histological target conditions in a multicentre
+  MASLD cohort, with lesion-resolved modelling, within-centre estimation and
+  replication against non-invasive tests.
+type: software
+license: MIT
+authors:
+  - family-names: Gupta
+    given-names: Shashank
+    affiliation: "Örebro University, Örebro, Sweden"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+keywords:
+  - MASLD
+  - exposomics
+  - metabolomics
+  - lipidomics
+  - PFAS
+  - liver fibrosis
+preferred-citation:
+  type: article
+  title: >-
+    Steatosis and fibrosis leave opposite imprints on the plasma exposome in
+    MASLD: a lesion-resolved analysis of a multicentre MASLD cohort
+  authors:
+    - family-names: Gupta
+      given-names: Shashank
+  year: 2026
+  journal: "TBD"
+  doi: "TBD"
